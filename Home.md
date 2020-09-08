@@ -16,7 +16,7 @@ Override **`attachBaseContext(Context base)`** method with the code below<br/><b
         `super.attachBaseContext(LocaleHelper.onAttach(base));`<br/>
     `}`<br/>
 
-Available parameter for **`loadLocales`** see here.
+Available parameter for **`loadLocales`** see [here](https://github.com/aliceapps/LocaleHelper/wiki/LoadLocales-methods).
 ### Set up a preference
 In your `preferences.xml` add `ListPreference` with the list of available locales, **`R.array.locales`** (from example above) must be preference values.<br/>
 In your Preference fragment implement **`SharedPreferences.OnSharedPreferenceChangeListener`** and override **`onSharedPreferenceChanged`** method.<br/>
